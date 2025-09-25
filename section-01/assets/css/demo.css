@@ -1,0 +1,16 @@
+/* demo styles moved from demo_index.html */
+:root{--bg:#f9ffe7}
+body{margin:0;font-family:Outfit,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;background:var(--bg);color:#121212}
+.container{max-width:1440px;padding:2rem;margin:0 auto}
+.spacer{height:30vh}
+.arch{display:flex;gap:60px;justify-content:space-between;max-width:1100px;margin-inline:auto}
+.arch__left{display:flex;flex-direction:column;min-width:300px}
+.arch__left .arch__info{max-width:356px;height:100vh;display:grid;place-items:center}
+.arch__left .arch__info .header{font-size:42px;font-weight:800;margin:0}
+.arch__left .arch__info .desc{color:rgba(18,18,18,0.8);font-size:18px;margin-top:6px;margin-bottom:28px}
+.arch__left .arch__info .link{padding:16px 18px;border-radius:40px;text-decoration:none;color:inherit;display:inline-flex;align-items:center;gap:8px}
+.arch__right{flex-shrink:1;height:100vh;width:100%;max-width:540px;position:relative;display:flex;flex-direction:column}
+.arch__right .img-wrapper{position:absolute;top:50%;left:0;transform:translateY(-50%);height:400px;width:100%;border-radius:16px;overflow:hidden}
+.arch__right img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+@media (max-width:768px){.arch{flex-direction:column;gap:20px}.arch__right .img-wrapper{position:static;transform:none;height:360px;width:100%;margin-bottom:20px}.arch__left .arch__info{height:auto;padding:20px 0}}
+@media (max-width:560px){.arch{gap:12px}.container{padding:10px}.arch__right .img-wrapper{border-radius:10px;height:280px}}

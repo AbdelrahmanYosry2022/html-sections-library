@@ -1,0 +1,30 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{display:flex;justify-content:center;align-items:center;min-height:100vh;background:#fff;font-family:Lato,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#111}
+section{padding-block:min(20vh,2rem);width:calc(min(76.5rem,90%));margin-inline:auto;color:#111}
+section h2{text-transform:capitalize;letter-spacing:.025em;font-size:clamp(2rem,1.8125rem + .75vw,2.6rem)}
+section a{display:inline-block;text-decoration:none}
+.container{margin-top:5em;display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2rem}
+.card{display:flex;flex-direction:column}
+.card .content{padding:.938rem .625rem}
+.card .content h3{text-transform:capitalize;font-size:clamp(1.5rem,1.3909rem + .4364vw,1.8rem);margin:0}
+.card .content p{margin:.625rem 0 1.25rem;color:#565656}
+.card .content ul{margin:0;padding:0;list-style:none;display:flex;align-items:center;flex-wrap:wrap;gap:.625rem}
+.card .content ul li{text-transform:uppercase;background:var(--clr-tag);color:#282828;font-weight:700;font-size:.8rem;padding:.375rem .625rem;border-radius:.188rem}
+.card .card-inner{position:relative;width:100%;height:18.75rem;background:var(--clr);border-radius:1.25rem;border-bottom-right-radius:0;overflow:hidden}
+.card .card-inner .box{width:100%;height:100%;background:#fff;border-radius:1.25rem;overflow:hidden;position:relative}
+.card .card-inner .imgBox{position:absolute;inset:0}
+.card .card-inner .imgBox img{width:100%;height:100%;object-fit:cover;display:block}
+.card .card-inner .icon{position:absolute;bottom:-.375rem;right:-.375rem;width:6rem;height:6rem;background:var(--clr);border-top-left-radius:50%}
+.card .card-inner .icon::before{position:absolute;content:"";bottom:.375rem;left:-1.25rem;background:transparent;width:1.25rem;height:1.25rem;border-bottom-right-radius:1.25rem;box-shadow:.313rem .313rem 0 .313rem #fff}
+.card .card-inner .icon::after{position:absolute;content:"";top:-1.25rem;right:.375rem;background:transparent;width:1.25rem;height:1.25rem;border-bottom-right-radius:1.25rem;box-shadow:.313rem .313rem 0 .313rem var(--clr)}
+.card .card-inner .icon .iconBox{position:absolute;inset:.625rem;background:#282828;border-radius:50%;display:flex;justify-content:center;align-items:center;transition:.3s}
+.card .card-inner .icon .iconBox span{color:#fff;font-size:1.5rem}
+
+/* custom per-card icon backgrounds (fallback when --clr not used) */
+.card:nth-child(1) .box .icon .iconBox{background:#d3b19a}
+.card:nth-child(2) .box .icon .iconBox{background:#70b3b1}
+.card:nth-child(3) .box .icon .iconBox{background:#d05fa2}
+
+@media (max-width:900px){.arch{gap:30px}}
+@media (max-width:768px){.arch{flex-direction:column;gap:20px}.arch__right .img-wrapper{position:static;transform:none;height:360px;width:100%;margin-bottom:20px}.arch__left .arch__info{height:auto;padding:20px 0}}
+@media (max-width:560px){.arch{gap:12px}.container{padding:10px}.arch__right .img-wrapper{border-radius:10px;height:280px}}
